@@ -1,0 +1,54 @@
+/*Reset default*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*Body styling*/
+body{
+    font-family: Arial, sans-serif;
+    background-image: url(240_F_1728431316_PqOzhC4xha9xFly8XyL2UCXPazCMXquw.jpg);
+    background-size: contain;
+    background-position:center;
+    background-color: gray;
+    color: blue;
+line-height: 3.5;
+background-repeat: no-repeat;
+}
+/*Header*/
+header{
+    background-color: #222;
+    color: green;
+    text-align: center;
+    padding: 30px 0;
+}
+/*sections*/
+section{
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: auto;
+}
+/*section Titles*/
+h2{
+    margin-bottom: 15px;
+    color: red;
+}
+/*Projects cards*/
+.project-card{
+    background: blueviolet;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+/*Contact*/
+.contact{
+    text-align: center;
+}
+/*footer*/
+footer{
+    text-align: center;
+    padding: 15px;
+    background: #222;
+    color: purple;
+    margin-top: 20px;
+}
